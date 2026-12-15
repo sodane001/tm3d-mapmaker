@@ -1,0 +1,31 @@
+{
+  "name": "東京ディズニーランド周辺（浦安市舞浜）",
+  "description": "千葉県浦安市舞浜の東京ディズニーランドとその周辺（約1.1km × 1.2km）。浦安市は国交省PLATEAUの対象外のため、建物は OpenStreetMap の形と高さの情報から作った立体（高さの情報がない建物は階数や用途からの推定）。地形は国土地理院の標高。地面は航空写真ではなくモデル。キャラクターやロゴ・看板の図柄は収録していません。",
+  "output": "maps/tokyo_disneyland.tm3d",
+  "signal_style": "horizontal",
+  "origin": [
+    35.6329,
+    139.8804
+  ],
+  "osm_bbox": [
+    139.8740,
+    35.6275,
+    139.8870,
+    35.6385
+  ],
+  "aerial_inner_zoom": 18,
+  "aerial_outer_zoom": 17,
+  "aerial_outer_radius_m": 1500,
+  "aerial_upscale": 2,
+  "terrain_spacing_m": 4.0,
+  "camera": {
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "distance": 900,
+    "yaw": 0,
+    "pitch": 38
+  }
+}

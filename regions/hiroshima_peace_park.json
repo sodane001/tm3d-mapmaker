@@ -1,0 +1,46 @@
+{
+  "name": "広島 平和記念公園（原爆ドーム〜平和記念資料館）",
+  "description": "広島県広島市中区の平和記念公園周辺（約1.0km × 1.3km）。原爆ドーム・相生橋から、原爆の子の像・原爆死没者慰霊碑・平和記念資料館・国際会議場まで、本川と元安川に挟まれた中島地区と対岸の街並み。建物は国交省PLATEAU（広島市中区 2024年度）のテクスチャ付きLOD2、地形は国土地理院の標高。地面は航空写真ではなくモデル（アスファルト・歩道の舗装・芝・水面などを材質ごとに描画）。地図の外側も PLATEAU LOD1 の建物を軽い立体で再現。",
+  "output": "maps/hiroshima_peace_park.tm3d",
+  "signal_style": "horizontal",
+  "landmarks": [
+    "hiroshima_peace"
+  ],
+  "water_flow": [
+    0.0,
+    -1.0
+  ],
+  "origin": [
+    34.3929,
+    132.4528
+  ],
+  "osm_bbox": [
+    132.4475,
+    34.3870,
+    132.4590,
+    34.3990
+  ],
+  "aerial_inner_zoom": 18,
+  "aerial_outer_zoom": 17,
+  "aerial_outer_radius_m": 2000,
+  "aerial_upscale": 2,
+  "terrain_spacing_m": 4.0,
+  "camera": {
+    "target": [
+      -15,
+      70,
+      0
+    ],
+    "distance": 520,
+    "yaw": 0,
+    "pitch": 32
+  },
+  "plateau_bldg_tileset": "https://assets.cms.plateau.reearth.io/assets/c3/b0b031-11c9-47c8-90a7-404c5f4c186a/34100_hiroshima-shi_city_2024_citygml_1_op_bldg_3dtiles_34101_naka-ku_lod2/tileset.json",
+  "plateau_tran_mvt": "https://assets.cms.plateau.reearth.io/assets/3a/819623-41dd-4fb5-9607-a84fba83e2ed/34100_hiroshima-shi_city_2024_citygml_1_op_tran_mvt_lod1/{z}/{x}/{y}.mvt",
+  "plateau_luse_mvt": "https://assets.cms.plateau.reearth.io/assets/eb/5132ed-4e28-45cf-93cc-af0728104fcf/34100_hiroshima-shi_city_2024_citygml_1_op_luse_mvt/{z}/{x}/{y}.mvt",
+  "outer_bldg_tileset": [
+    "https://assets.cms.plateau.reearth.io/assets/9b/776f13-5dfc-4fc9-b358-2cf7a1067cc7/34100_hiroshima-shi_city_2024_citygml_1_op_bldg_3dtiles_34101_naka-ku_lod1/tileset.json",
+    "https://assets.cms.plateau.reearth.io/assets/d3/c2581a-3e4d-4c8a-8720-0df22205699b/34100_hiroshima-shi_city_2024_citygml_1_op_bldg_3dtiles_34104_nishi-ku_lod1/tileset.json",
+    "https://assets.cms.plateau.reearth.io/assets/1d/4cda01-9592-4d65-a8e7-c1388fde31c7/34100_hiroshima-shi_city_2024_citygml_1_op_bldg_3dtiles_34103_minami-ku_lod1/tileset.json"
+  ]
+}

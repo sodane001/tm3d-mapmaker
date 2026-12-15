@@ -1,0 +1,33 @@
+{
+  "name": "渋谷スクランブル交差点",
+  "description": "東京都渋谷区・渋谷駅前スクランブル交差点周辺（約630m × 560m）。建物は国交省PLATEAUのテクスチャ付きLOD2モデル、地形は国土地理院5mメッシュ標高、地面は航空写真ではなくモデル（アスファルト・歩道の舗装・芝などを材質ごとに描画）。",
+  "output": "maps/shibuya_scramble.tm3d",
+  "signal_style": "horizontal",
+  "origin": [
+    35.659482,
+    139.70056
+  ],
+  "osm_bbox": [
+    139.697,
+    35.657,
+    139.704,
+    35.662
+  ],
+  "aerial_inner_zoom": 18,
+  "aerial_outer_zoom": 17,
+  "aerial_outer_radius_m": 1400,
+  "camera": {
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "distance": 420,
+    "yaw": -35,
+    "pitch": 38
+  },
+  "aerial_upscale": 2,
+  "terrain_spacing_m": 4.0,
+  "plateau_tran_mvt": "https://assets.cms.plateau.reearth.io/assets/a9/127c8d-6901-4ddb-9ee0-29866ac80669/13113_shibuya-ku_pref_2025_citygml_1_op_tran_mvt_lod1/{z}/{x}/{y}.mvt",
+  "plateau_bldg_tileset": "https://assets.cms.plateau.reearth.io/assets/16/b016d3-42ef-4428-ad99-d229310b39fd/13113_shibuya-ku_pref_2025_citygml_1_op_bldg_3dtiles_13113_shibuya-ku_lod2/tileset.json"
+}
